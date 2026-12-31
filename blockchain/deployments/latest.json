@@ -1,0 +1,10 @@
+{
+  "network": "amoy",
+  "chainId": 80002,
+  "contractName": "CertificateRegistry",
+  "contractAddress": "0x60bD0df240D74FFc83f94CE1205FE939413F03F7",
+  "deployer": "0x96fc9Df30abe3E78E8CC4f9c3e77a5a6D29BD923",
+  "owner": "0x96fc9Df30abe3E78E8CC4f9c3e77a5a6D29BD923",
+  "deployedAt": "2026-07-04T09:06:20.343Z",
+  "blockNumber": 41337580
+}
